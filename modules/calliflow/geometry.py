@@ -1,4 +1,4 @@
-"""Selected Calliflow operations; this is not the complete module."""
+"""Region geometry features for directional relations."""
 
 from __future__ import annotations
 

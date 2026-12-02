@@ -1,4 +1,4 @@
-"""Selected Evirestore Version B operations; this is not the complete module."""
+"""Align region evidence with visual slots."""
 
 from __future__ import annotations
 

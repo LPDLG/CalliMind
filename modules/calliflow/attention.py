@@ -1,4 +1,4 @@
-"""Selected Calliflow operations; this is not the complete module."""
+"""Geometry-biased attention over region features."""
 
 from __future__ import annotations
 

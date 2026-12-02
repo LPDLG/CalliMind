@@ -1,4 +1,4 @@
-"""Selected Glyphanchor operations; this is not the complete module."""
+"""Visual support statistics for candidate tokens."""
 
 from __future__ import annotations
 

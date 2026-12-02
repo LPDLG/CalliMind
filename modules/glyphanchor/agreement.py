@@ -1,4 +1,4 @@
-"""Selected Glyphanchor operations; this is not the complete module."""
+"""Agreement between candidate attention and visual evidence."""
 
 from __future__ import annotations
 

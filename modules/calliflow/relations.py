@@ -1,4 +1,4 @@
-"""Selected Calliflow operations; this is not the complete module."""
+"""Directed region relation features and local adjacency."""
 
 from __future__ import annotations
 
@@ -10,7 +10,6 @@ def pairwise_geometry(regions: torch.Tensor) -> torch.Tensor:
     """Construct the directed relation descriptor used by a local edge scorer.
 
     The last axis of regions stores normalized center, size, area, and corners.
-    This function deliberately stops before edge prediction and sequence decoding.
     """
     if regions.ndim != 2 or regions.shape[-1] < 8:
         raise ValueError("regions must have shape [N, at least 8]")
@@ -33,11 +32,7 @@ def pairwise_geometry(regions: torch.Tensor) -> torch.Tensor:
 
 
 def propose_local_neighbors(regions: torch.Tensor, neighbors: int = 4) -> torch.Tensor:
-    """Return a local adjacency proposal from normalized region centers.
-
-    This is only one source of candidate links. The private graph builder also
-    considers layout structure and cross-column transitions.
-    """
+    """Return a local adjacency proposal from normalized region centers."""
     if regions.ndim != 2 or regions.shape[-1] < 2:
         raise ValueError("regions must have shape [N, D]")
     count = regions.shape[0]

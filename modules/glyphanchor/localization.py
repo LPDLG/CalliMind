@@ -1,4 +1,4 @@
-"""Selected Glyphanchor operations; this is not the complete module."""
+"""Candidate localization over visual slots."""
 
 from __future__ import annotations
 

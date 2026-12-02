@@ -1,4 +1,4 @@
-"""Selected Evirestore Version B operations; this is not the complete module."""
+"""Visual evidence aggregation and residual bounds."""
 
 from __future__ import annotations
 
@@ -17,7 +17,7 @@ def normalize_similarity(scores: torch.Tensor) -> torch.Tensor:
 
 
 def summarize_evidence(embeddings: torch.Tensor, scores: torch.Tensor) -> tuple[torch.Tensor, torch.Tensor]:
-    """Aggregate K retrieved vectors for each visual slot without decoding."""
+    """Aggregate retrieved vectors for each visual slot."""
     if embeddings.ndim != 4 or scores.shape != embeddings.shape[:-1]:
         raise ValueError("expected embeddings [B,N,K,D] and scores [B,N,K]")
     if embeddings.shape[-2] == 0:

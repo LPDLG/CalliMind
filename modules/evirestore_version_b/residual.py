@@ -1,4 +1,4 @@
-"""Selected Evirestore Version B operations; this is not the complete module."""
+"""Bounded visual residual operation."""
 
 from __future__ import annotations
 
@@ -8,11 +8,7 @@ from torch import nn
 
 
 class BoundedVisualResidual(nn.Module):
-    """Predict a bounded residual direction and magnitude from supplied features.
-
-    This is the isolated directional restorer used by the larger EviRestore
-    module. Evidence preparation and the module's gates are not included.
-    """
+    """Predict a bounded residual direction and magnitude from supplied features."""
 
     def __init__(self, input_dim: int, latent_dim: int, hidden_dim: int, max_ratio: float = 0.35):
         super().__init__()
