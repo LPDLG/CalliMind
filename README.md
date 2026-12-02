@@ -2,7 +2,7 @@
 
 ## Contents
 
-- `modules/`: CalliFlow, EviRestore Version B, and GlyphAnchor.
+- `modules/`: CalliFlow, EviRestore, and GlyphAnchor.
 - `vision/`: visual feature operations.
 - `image/`: image loading and transforms.
 - `color/`: color operations.
